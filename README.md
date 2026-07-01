@@ -10,3 +10,5 @@
 
 > till fictkin ( doubles int )
 
+![8633](https://github.com/user-attachments/assets/ac51a644-28f7-43b2-b7eb-601785379e86)
+`mi vida loca!` 
