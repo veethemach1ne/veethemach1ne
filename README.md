@@ -1,12 +1,12 @@
-## working.
+`widen the distance between us`
 
+<img width="736" height="736" alt="8631" src="https://github.com/user-attachments/assets/43d7d42c-bbfb-4d66-b60b-c6458ba937d8" />
 
-<img width="736" height="736" alt="7832" src="https://github.com/user-attachments/assets/f5e0f8b7-c9d7-4539-be04-4a019de5f724" />
+> kiki  wei  till
+ 
+> taken + 15 + aiwc including friends
 
-   *Hamilton doesn't hesitate, he takes and he takes.*
+> trans ( he they it ) omni
 
-   > ze/vee/skin/front
-> 
-                                                          
-
+> till fictkin ( doubles int )
 
