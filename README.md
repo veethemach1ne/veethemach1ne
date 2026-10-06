@@ -1,7 +1,7 @@
-<img src= https://github.com/user-attachments/assets/c7ab9a04-0a08-4469-8797-c6c7ac76c493 width= 100%>
+<img src= https://github.com/user-attachments/assets/90a919e3-3af4-4007-98ef-2e683475f6c0 width= 100%>
 
 
-# ༺   " maybe if I realized sooner. ,,   ༻
+# ༺   " I just want to live. ,,   ༻
 
 > li **kiki** luka
 
@@ -20,3 +20,6 @@
 > yumeshippers iwvec. I don't mind you guys, but sometimes I just dont like the fact, and find it weird, especially if you have an actual partner. (familial/platonic yumeshippers int freely!)
 
 > I really like ivantill and hyunluka! 
+
+
+     # is that so wrong? 
