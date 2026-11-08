@@ -1,5 +1,4 @@
-<img src= ![11346](https://github.com/user-attachments/assets/a0a3bfae-0e89-4ac3-9577-ae98237fd508)
- width= 100%>
+<img src= https://github.com/user-attachments/assets/a0a3bfae-0e89-4ac3-9577-ae98237fd508 width= 100%>
 
 
 # ༺   " I just want to live. ,,   ༻
