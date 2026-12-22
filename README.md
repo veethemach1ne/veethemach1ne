@@ -22,4 +22,4 @@
 > I really like ivantill and hyunluka! 
 
 
-     # shes got real big ex pec rations! 
+     # shes got real big ex pec tations! 
