@@ -3,7 +3,7 @@
 
 # ༺   " Shes got big expectations! ,,   ༻
 
-> li **kiki** luka
+> smg4 **kiki** chloe + skin 
 
 > taken 15 english
 
